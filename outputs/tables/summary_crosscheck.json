@@ -1,0 +1,61 @@
+{
+  "two_companies": {
+    "rate_sv": 315.3873045997103,
+    "rate_lambeth": 37.537825104378136,
+    "rr": 8.401853429780243,
+    "rr_ci": [
+      6.844988674049084,
+      10.31282072432598
+    ],
+    "fisher_p": 1.4720832927318505e-166,
+    "diff_per_10k": 277.8494794953322,
+    "diff_ci": [
+      259.1937321831123,
+      296.5052268075521
+    ]
+  },
+  "kde": {
+    "peak_dist_to_broad_m": 38.21875347325716,
+    "broad_rank": 1
+  },
+  "voronoi_top5": [
+    {
+      "pump": "Broad St",
+      "deaths": 359,
+      "area_km2": 0.21677264603153956,
+      "deaths_per_km2": 1656.11301320632
+    },
+    {
+      "pump": "So Soho",
+      "deaths": 64,
+      "area_km2": 0.15129842095272922,
+      "deaths_per_km2": 423.00507564448264
+    },
+    {
+      "pump": "Briddle St",
+      "deaths": 27,
+      "area_km2": 0.12382730845365472,
+      "deaths_per_km2": 218.045601872267
+    },
+    {
+      "pump": "Crown Chapel",
+      "deaths": 61,
+      "area_km2": 0.31780051240641,
+      "deaths_per_km2": 191.94430977503245
+    },
+    {
+      "pump": "Oxford St #1",
+      "deaths": 12,
+      "area_km2": 0.11148934260799478,
+      "deaths_per_km2": 107.63360622003965
+    }
+  ],
+  "voronoi_broad": [
+    {
+      "pump": "Broad St",
+      "deaths": 359,
+      "area_km2": 0.21677264603153956,
+      "deaths_per_km2": 1656.11301320632
+    }
+  ]
+}

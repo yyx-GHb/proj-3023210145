@@ -1,0 +1,14 @@
+{
+  "n_deaths_map": 578,
+  "n_deaths_map_v2": 578,
+  "n_pumps": 13,
+  "n_street_segments": 528,
+  "street_km": 47.56,
+  "broad_st_per_deaths_nearest": 359,
+  "broad_st_per_deaths_share": 0.6211,
+  "within_100m": 77,
+  "within_200m": 250,
+  "table1_total_deaths": 616,
+  "rate_sv": 315.4,
+  "rate_lambeth": 37.5
+}
